@@ -3,7 +3,13 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/ activity_constraint.xml" value="0.17864583333333334" />
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_constraint.xml" value="0.264" />
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_constraint2.xml" value="0.264" />
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_helloworld.xml" value="0.536" />
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_linear.xml" value="0.1" />
         <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_main.xml" value="0.21979166666666666" />
+        <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_table.xml" value="0.264" />
       </map>
     </option>
   </component>

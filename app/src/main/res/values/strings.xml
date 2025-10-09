@@ -1,3 +1,27 @@
 <resources>
     <string name="app_name">My Application</string>
+    <!-- 应用标题 -->
+    <string name="app_title">ConstraintLayoutTest</string>
+    <string name="input_label">Input</string>
+    <string name="default_result">0.0</string>
+
+    <!-- 数字按钮 -->
+    <string name="button_0">0</string>
+    <string name="button_1">1</string>
+    <string name="button_2">2</string>
+    <string name="button_3">3</string>
+    <string name="button_4">4</string>
+    <string name="button_5">5</string>
+    <string name="button_6">6</string>
+    <string name="button_7">7</string>
+    <string name="button_8">8</string>
+    <string name="button_9">9</string>
+
+    <!-- 操作符按钮 -->
+    <string name="button_add">+</string>
+    <string name="button_subtract">-</string>
+    <string name="button_multiply">×</string>
+    <string name="button_divide">÷</string>
+    <string name="button_equals">=</string>
+    <string name="button_dot">.</string>
 </resources>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#333333"
+    android:stretchColumns="*">  <!-- 关键：让所有列拉伸填满 -->
+
+    <!-- 标题行 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_span="2"
+            android:layout_height="wrap_content"
+            android:text="Hello TableLayout"
+            android:background="#999c9a"
+            android:textColor="#e0e0e0" />
+    </TableRow>
+    <!--android:layout_width="match_parent" 这个设置会被忽略！
+     -->
+
+    <!-- 第二部分-->
+    <TableRow>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text=" Open..."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:gravity="right"
+            android:text="Ctrl-O"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text=" Save..."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:gravity="right"
+            android:text="Ctrl-S"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text=" Save as..."/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:gravity="right"
+            android:text="Ctrl-Shift-S"/>
+
+    </TableRow>
+
+    <!-- 第一条灰线 -->
+    <View
+        android:layout_height="3dp"
+        android:background="#666666" />
+
+    <!-- 第三部分-->
+    <TableRow>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text="X Import..."/>
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text="X Export..."/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:gravity="right"
+            android:text="Ctrl-E"/>
+
+    </TableRow>
+    <!-- 第二条灰线 -->
+    <View
+        android:layout_height="3dp"
+        android:background="#666666" />
+        />
+    <!-- 第四部分 -->
+    <TableRow>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#333333"
+            android:textColor="#999c9a"
+            android:text=" Quit.."/>
+    </TableRow>
+</TableLayout>
+
+<!--
+TableLayout 的列宽规则
+每列的宽度由该列中最宽的单元格决定.
+match_parent在 TableLayout 中不生效- 它会被忽略.
+单元格宽度受列宽约束，无法超越所在列的宽度-->
