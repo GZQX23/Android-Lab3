@@ -1,0 +1,35 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/textsize"
+        android:title="字体大小">
+        <menu>
+            <item
+                android:id="@+id/s"
+                android:title="小（10号字）"/>
+            <item
+                android:id="@+id/m"
+                android:title="中（16号字）"/>
+            <item
+                android:id="@+id/l"
+                android:title="大（20号字）"/>
+        </menu>
+    </item>
+    <item
+        android:id="@+id/menu"
+        android:title="普通菜单栏">
+    </item>
+    <item
+        android:id="@+id/textcolor"
+        android:title="字体颜色">
+        <menu>
+            <item
+                android:id="@+id/red"
+                android:title="红色"/>
+            <item
+                android:id="@+id/black"
+                android:title="黑色"/>
+        </menu>
+    </item>
+</menu>

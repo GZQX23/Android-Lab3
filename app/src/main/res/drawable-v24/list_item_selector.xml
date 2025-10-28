@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--&lt;!&ndash; 按下/选中时的状态 - 红色背景 &ndash;&gt;
+    <item android:state_pressed="true" android:drawable="@color/red" />
+    <item android:state_activated="true" android:drawable="@color/red" />
+    <item android:state_selected="true" android:drawable="@color/red" />
+    &lt;!&ndash; 默认状态 - 透明或白色背景 &ndash;&gt;
+    <item android:drawable="@android:color/transparent" />
+-->
+</selector>

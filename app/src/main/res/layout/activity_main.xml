@@ -1,34 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
-    android:background="#FFFFFF">
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
 
-    <!-- 应用图标 -->
-    <ImageView
-        android:layout_width="100dp"
-        android:layout_height="100dp"
-        android:src="@mipmap/ic_launcher"
-        android:layout_marginBottom="24dp"/>
-
-    <!-- 应用名称 -->
-    <TextView
-        android:layout_width="wrap_content"
+    <Button
+        android:id="@+id/btn_exp1"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/app_name"
-        android:textSize="24sp"
-        android:textColor="#000000"
-        android:textStyle="bold"/>
+        android:text="实验一"/>
 
-    <!-- 欢迎语 -->
-    <TextView
-        android:layout_width="wrap_content"
+    <Button
+        android:id="@+id/btn_exp2"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Welcome to My Application"
-        android:textSize="16sp"
-        android:textColor="#666666"
-        android:layout_marginTop="8dp"/>
+        android:text="实验二"/>
+
+    <Button
+        android:id="@+id/btn_exp3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验三"/>
+
+    <Button
+        android:id="@+id/btn_exp4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验四"/>
 
 </LinearLayout>

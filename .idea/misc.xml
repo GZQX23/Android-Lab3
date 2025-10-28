@@ -3,6 +3,25 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/drawable-v24/list_item_selector.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/drawable/ic_launcher_background.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_constraint.xml" value="0.10885416666666667" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_constraint2.xml" value="0.10885416666666667" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_helloworld.xml" value="0.10885416666666667" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_linear.xml" value="0.10885416666666667" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_main.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/activity_table.xml" value="0.10885416666666667" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/simple_item.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test01_main.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test01_simple_item.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test02_login.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test03_main.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test04_list_item.xml" value="0.1" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/layout/test04_main.xml" value="0.12280701754385964" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/menu/test03_menu_main.xml" value="0.14270833333333333" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/menu/test04_list_actionmode.xml" value="0.16" />
+        <entry key="..\:/A/A31/YDRJKF/Android-Labs/Lab3/MyApplication/app/src/main/res/menu/test04_menu.xml" value="0.1" />
         <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/ activity_constraint.xml" value="0.17864583333333334" />
         <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_constraint.xml" value="0.264" />
         <entry key="..\:/software/Android/AllProject/MyApplication/app/src/main/res/layout/activity_constraint2.xml" value="0.264" />

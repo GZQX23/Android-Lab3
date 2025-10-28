@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.example.myapplication03;
 
 import org.junit.Test;
 
